@@ -9,7 +9,7 @@
 <meta name="author" content="Md Kamran">
 <meta name="theme-color" content="#f8f9fc">
 
-<!-- Open Graph -->
+<!-- Open Graph / WhatsApp / LinkedIn -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://md-kamranportfolio.netlify.app/">
 <meta property="og:title" content="Md Kamran builds AI-powered web products.">
@@ -23,15 +23,21 @@
 <meta property="og:site_name" content="Md Kamran Portfolio">
 <meta property="og:locale" content="en_IN">
 
-<!-- Twitter -->
+<!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Md Kamran builds AI-powered web products.">
 <meta name="twitter:description" content="3rd year B.Tech CSE (Data Science) student at MACET Patna. I turn ideas into deployed software — dashboards, assistants & tools.">
 <meta name="twitter:image" content="https://md-kamranportfolio.netlify.app/og-image.jpg">
 <meta name="twitter:image:alt" content="Md Kamran — AI-Powered Web Products">
-(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
-document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
-document.documentElement.classList.add('js')})();
+
+<!-- Theme Script (properly placed & closed) -->
+<script>
+(function(){
+  var t;
+  try { t = localStorage.getItem('theme'); } catch(e) {}
+  document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.classList.add('js');
+})();
 </script>
 <link rel="stylesheet" href="css/style.css">
 </head>
